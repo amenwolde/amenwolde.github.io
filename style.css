@@ -216,6 +216,11 @@ h2 {
   max-width: 640px;
 }
 
+.author-me {
+  font-weight: 700;
+  color: var(--ink);
+}
+
 .image-row {
   display: flex;
   flex-wrap: wrap;
